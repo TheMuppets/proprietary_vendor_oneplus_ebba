@@ -15,10 +15,13 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/ebba/proprietary/odm/etc/acdbdata/Speaker_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Speaker_cal.acdb \
     vendor/oneplus/ebba/proprietary/odm/etc/camera/fb_default:$(TARGET_COPY_OUT_ODM)/etc/camera/fb_default \
     vendor/oneplus/ebba/proprietary/odm/etc/camera/fwk_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/fwk_config.json \
+    vendor/oneplus/ebba/proprietary/odm/etc/wifi/bdwlan.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlan.bin \
+    vendor/oneplus/ebba/proprietary/odm/etc/wifi/bdwlanu.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/bdwlanu.bin \
     vendor/oneplus/ebba/proprietary/odm/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_ODM)/firmware/tfa98xx.cnt \
     vendor/oneplus/ebba/proprietary/odm/firmware/tp/20813/FW_FT3518_SAMSUNG.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/20813/FW_FT3518_SAMSUNG.img \
     vendor/oneplus/ebba/proprietary/odm/firmware/tp/20813/FW_FT3518_SAMSUNG_FAE.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/20813/FW_FT3518_SAMSUNG_FAE.img \
     vendor/oneplus/ebba/proprietary/odm/firmware/tp/20813/LIMIT_FT3518_SAMSUNG.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/20813/LIMIT_FT3518_SAMSUNG.img \
+    vendor/oneplus/ebba/proprietary/odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_ODM)/vendor/etc/wifi/WCNSS_qcom_cfg.ini \
     vendor/oneplus/ebba/proprietary/odm/vendor/firmware/goodixfp.b00:$(TARGET_COPY_OUT_ODM)/vendor/firmware/goodixfp.b00 \
     vendor/oneplus/ebba/proprietary/odm/vendor/firmware/goodixfp.b01:$(TARGET_COPY_OUT_ODM)/vendor/firmware/goodixfp.b01 \
     vendor/oneplus/ebba/proprietary/odm/vendor/firmware/goodixfp.b02:$(TARGET_COPY_OUT_ODM)/vendor/firmware/goodixfp.b02 \
@@ -274,5 +277,6 @@ PRODUCT_PACKAGES += \
     odm_lib_rfsa_adsp_dirac_so \
     odm_lib_rfsa_adsp_dirac_resource_dar \
     odm_lib_rfsa_adsp_libdirac-capiv2_so \
+    cnss-daemon \
     hvdcp_opti \
     android.hardware.keymaster@4.1-service-qti
