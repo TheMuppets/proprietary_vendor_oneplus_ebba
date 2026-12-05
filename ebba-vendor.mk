@@ -279,4 +279,5 @@ PRODUCT_PACKAGES += \
     odm_lib_rfsa_adsp_libdirac-capiv2_so \
     cnss-daemon \
     hvdcp_opti \
-    android.hardware.keymaster@4.1-service-qti
+    android.hardware.keymaster@4.1-service-qti \
+    rmt_storage
